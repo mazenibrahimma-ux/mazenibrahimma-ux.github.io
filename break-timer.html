@@ -38,6 +38,10 @@ td:first-child{color:var(--ink);white-space:nowrap;font-weight:600}
 .step b{display:block;color:var(--ink)}
 .note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--mut);font-size:15px;margin:16px 0}
 .note b{color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.gal figure{margin:0}
+.gal img{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.gal figcaption{color:var(--mut);font-size:13px;margin-top:6px}
 @media(max-width:640px){td:first-child{white-space:normal}}
 </style>
 </head>
@@ -59,6 +63,7 @@ td:first-child{color:var(--ink);white-space:nowrap;font-weight:600}
   <div class="status">
     <b>Where it stands: prototype, in progress.</b>
     The design is finished (v3 shells), the STL files are with the print shop for the first print, and the electronics are being assembled next. Nothing is tested in daily use yet and nothing is for sale. Everything below is the design as built, not a shipped product.
+    <br><br><b>Update, 1 December 2026:</b> the first printed case came back from the print shop on 30 November. Photos are in the section "First printed case" below.
   </div>
 </section>
 
@@ -186,6 +191,17 @@ td:first-child{color:var(--ink);white-space:nowrap;font-weight:600}
     <img src="bt-v3-section.jpg" alt="Section through one AAA cell showing contact plate, cell, spring and second plate, with a close-up of the plate pocket">
     <figcaption>v3, section through one cell: contact plate, AAA cell, compressed spring, plate. The close-up shows the 0.30 mm pocket with the relief slot behind the plate.</figcaption>
   </figure>
+</section>
+
+<section>
+  <h2>First printed case</h2>
+  <p>Collected from CreatoTech on 30 November 2026: white PLA, printed with no supports. The layer edges on the walls are rough, as expected from a first print. Both AAA cells seat in the case, and the 8 mm centre hole goes through the outer face. The electronics are not assembled yet.</p>
+  <div class="gal">
+    <figure><img src="bt-print-1.jpg" alt="Outer face of the printed shell with the 8 mm centre hole" loading="lazy"><figcaption>Outer face, 8 mm centre hole through the dish.</figcaption></figure>
+    <figure><img src="bt-print-2.jpg" alt="Two AAA cells seated in the printed shell" loading="lazy"><figcaption>Both AAA cells seated.</figcaption></figure>
+    <figure><img src="bt-print-3.jpg" alt="Angled view of the inside of the printed shell" loading="lazy"><figcaption>Inside of a shell, angled.</figcaption></figure>
+    <figure><img src="bt-print-4.jpg" alt="Inside of the printed shell showing the button mount, motor cradle and screw bosses" loading="lazy"><figcaption>Inside of a shell: button mount, motor cradle, screw bosses.</figcaption></figure>
+  </div>
 </section>
 
 <section>
